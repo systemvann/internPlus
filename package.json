@@ -28,7 +28,7 @@
 
   "dependencies": {
 
-    "firebase": "^12.7.0",
+    "firebase": "^12.14.0",
 
     "i18next": "^23.15.1",
 
@@ -38,15 +38,15 @@
 
     "pdf-lib": "^1.17.1",
 
-    "react": "^19.2.3",
+    "react": "^19.2.7",
 
-    "react-dom": "^19.2.3",
+    "react-dom": "^19.2.7",
 
     "react-i18next": "^15.7.1",
 
     "react-konva": "^19.2.1",
 
-    "react-router-dom": "^7.13.0",
+    "react-router-dom": "^7.16.0",
 
     "sonner": "^2.0.7"
 
@@ -58,11 +58,17 @@
 
     "@types/node": "^22.14.0",
 
+    "@types/react": "^19.2.16",
+
+    "@types/react-dom": "^19.2.3",
+
     "@typescript-eslint/eslint-plugin": "^8.54.0",
 
     "@typescript-eslint/parser": "^8.54.0",
 
     "@vitejs/plugin-react": "^5.0.0",
+
+    "autoprefixer": "^10.5.0",
 
     "eslint": "^9.39.2",
 
@@ -78,11 +84,15 @@
 
     "eslint-plugin-react-hooks": "^7.0.1",
 
-    "firebase-admin": "^13.6.1",
+    "firebase-admin": "^13.10.0",
 
     "globals": "^17.3.0",
 
+    "postcss": "^8.5.15",
+
     "prettier": "^3.8.1",
+
+    "tailwindcss": "^4.3.0",
 
     "typescript": "~5.8.2",
 

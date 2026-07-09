@@ -16,11 +16,13 @@
     "firebase-admin": "^13.6.1",
     "firebase-functions": "^6.4.0",
     "internplus-portal": "file:..",
+    "nodemailer": "^9.0.1",
     "pdf-lib": "^1.17.1",
     "sharp": "^0.33.5",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
+    "@types/nodemailer": "^8.0.1",
     "typescript": "~5.8.2"
   }
 }
